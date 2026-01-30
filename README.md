@@ -11,7 +11,6 @@ Instalación
 1. Instalar dependencias
 
 ```bash
-cd /Users/andersonsinche/ejemplo-api
 npm install
 ```
 
